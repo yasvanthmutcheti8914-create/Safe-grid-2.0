@@ -1,0 +1,5 @@
+{
+  "name": "SafeGrid AI",
+  "description": "Public Safety Monitoring & Incident-Management Platform with Gemini Observable Behavior Detection and Human-in-the-Loop Verification.",
+  "capabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
